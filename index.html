@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css">
@@ -18,7 +18,7 @@
 <body>
     <section class="presentacion">
         <h2>Bauti Bustos</h2>
-        <h1>Backend Developer</h1>
+        <h1>Técnico de Soporte IT · Help Desk</h1>
     </section>
     <!--
     https://getbootstrap.com/docs/5.3/layout/breakpoints/
@@ -27,7 +27,7 @@
           L md = 	≥768px (dimenciones)
     -->
     <section class="descripcion flex-column flex-md-row">
-        <img src="img/monky.png" alt="imagen de perfil"><h3 class="oxygen-regular text-center text-md-start">Hola! esta son mis primeras incursiones en HTML junto a CSS y como Frontend. Mi real interes y facilidad esta dentro del desarollo Backend.</h3>
+        <img src="img/monky.png" alt="imagen de perfil"><h3 class="oxygen-regular text-center text-md-start">Técnico de soporte IT con experiencia en el sector público: atención presencial a usuarios, mantenimiento de equipos e infraestructura de red. Mi formación en Desarrollo de Software me permite diagnosticar incidentes a nivel de sistemas, servidores y bases de datos. Actualmente me estoy formando en Active Directory.</h3>
     </section>
 
     <!-- seccion de proyectos -->
@@ -39,33 +39,11 @@
                 mb-4: Agrega un margen inferior para separar las tarjetas cuando se apilan.S
             -->
             <div class="col-md-6 mb-4">
-            <!-- 
-                Los "a" con links son lo que hace q la card te deje hacerle click e ir al repo
-            -->
-                <a href="https://github.com/bautibustos/BotDiscordJuegos" target="_blank">
-                        <article class="card tarjeta">
-                            <h3 class="oxygen-bold">BotDiscordJuegos</h3>
-                            <p>Un simple bot de discord el cual hace una consulta a una API de videojuegos, para luego filtrar las plataformas de interes y generar un listado de juegos gratuitos y notificarlos en discord.</p>
-                        </article>
-                    
-                </a>
-            </div>
-            <div class="col-md-6 mb-4">
-                <a href="https://github.com/bautibustos/incremental-backup" target="_blank">
+                <a href="https://github.com/bautibustos/RelevamientoRemoto" target="_blank">
                     <article class="card tarjeta">
-                        <h3 class="oxygen-bold">incremental-backup</h3>
-                        <p>Script de consola hecho en Python para realizar backups incrementales de forma automatica durante la semana y un backup completo durante el fin de semana. Configuracion de ubicaciones y horarios en "config.json"</p>
+                        <h3 class="oxygen-bold">RelevamientoRemoto</h3>
+                        <p>Herramienta en Python para relevar equipos de una red por área o piso: verifica por ping cuáles responden y obtiene por WMI su inventario de hardware (SO, CPU, placa madre, RAM, GPU, discos HDD/SSD) y el usuario logueado, exportando todo a Excel. Los equipos sin respuesta quedan registrados aparte.</p>
                     </article>
-                </a>
-            </div>
-            <div class="col-md-6 mb-4">
-                <a href="https://github.com/bautibustos/AutoSend" target="_blank">
-                    
-                        <article class="card tarjeta">
-                            <h3 class="oxygen-bold">AutoSend</h3>
-                            <p>Script automatizado para enviar WhatsApp de forma masiva sin utilizar su API.</p>
-                        </article>
-                    
                 </a>
             </div>
         </div>
@@ -76,14 +54,15 @@
         <h2 class="title oxygen-bold">Experiencia Laboral</h2>
         <article class="izq">
             <h3 class="oxygen-regular">Ministerio de Bioagroindustria</h3>
-            <h4>Soporte tecnico, Desarrollador y mantenimiento de infraestructura</h4>
-            <p class="descripcion oxygen-regular">Desarrollo de proyecto "AutoSend", automatizacion de procesos en Python, Manejo de Exel con dicho lenguaje.</p>
-            <p class="tags rounded-2">Enero 2024 - Actualidad</p>
+            <h4>Soporte Técnico y Desarrollador</h4>
+            <p class="descripcion oxygen-regular">Atención presencial a usuarios; diagnóstico y resolución de incidentes de hardware, software y conectividad. Mantenimiento preventivo y correctivo de PCs y gestión de la infraestructura de red. Desarrollo de "RelevamientoRemoto" para el inventario remoto de equipos.</p>
+            <p class="tags rounded-2">Diciembre 2023 - Actualidad</p>
         </article>
         <article class="izq">
-            <h3 class="oxygen-regular">Ministerio de Agricultura y Ganaderia</h3>
-            <p class="descripcion">Desarrollo de sistema de invetario en Python y base de datos en MySQL, soporte tecnico.</p>
-            <p class="tags">Septiembre 2022 - Diciembre 2023</p>
+            <h3 class="oxygen-regular">Ministerio de Agricultura y Ganadería</h3>
+            <h4>Soporte Técnico y Desarrollador</h4>
+            <p class="descripcion">Tareas generales de soporte para el área de sistemas y asistencia a usuarios.</p>
+            <p class="tags">Septiembre 2023 - Diciembre 2023</p>
         </article>
     </section>
 
@@ -145,6 +124,10 @@
                     Windows Server 2016
                 </li>
                 <li>
+                    <img src="img/so/windows.webp" height="32" alt="Windows logo">
+                    Active Directory (en formación)
+                </li>
+                <li>
                     <img src="img/so/ubuntu.png" height="24" alt="ubuntu logo">
                     Ubuntu
                 </li>
@@ -165,7 +148,7 @@
             <svg class="iconos" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="0" viewBox="0 0 152 152" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M141.1 42.7v66.7c0 6.4-5.2 11.6-11.5 11.6h-6V58L76.1 94.7 27.2 55.9V121h-4.6c-6.4 0-11.6-5.2-11.6-11.6V42.6C11 36.2 16.2 31 22.6 31h3.9l51.1 41.9 49.3-41.8h2.6c6.4 0 11.6 5.2 11.6 11.6z" fill="#000000" opacity="1" data-original="#000000" class=""></path></g></svg>
         </a>
     </div>
-    <p class="p-footer">Copyright &copy; 2025. All rights reserved.</p>
+    <p class="p-footer">Copyright &copy; 2026. All rights reserved.</p>
     <p class="p-footer">Designed with a lot 🔥 by Bauti</p>
 </footer>
 </html> 
